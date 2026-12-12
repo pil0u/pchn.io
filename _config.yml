@@ -1,2 +1,19 @@
-theme: jekyll-theme-hacker
-title: PCHN.IO
+title: pchn.io
+description: Notes on the small technical decisions behind my side projects.
+lang: en
+url: https://pchn.io
+
+# Posts live at pchn.io/blog/<slug>/
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: blog/feed.xml
+
+exclude:
+  - README.md
+  - LICENSE
