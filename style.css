@@ -1,12 +1,13 @@
-body { max-width: 40rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; color: #1f2328; }
-a { color: #0f766e; }
-a:visited { color: #6e5494; }
+html { color-scheme: dark; }
+body { max-width: 40rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; background: #121416; color: #e4e7ea; }
+a { color: #5fd4c4; }
+a:visited { color: #b9a3e3; }
 header { margin: 1rem 0 2.5rem; }
 header a, header a:visited { color: inherit; font-weight: bold; text-decoration: none; }
-time { color: #626a73; font-variant-numeric: tabular-nums; }
+time { color: #959ea8; font-variant-numeric: tabular-nums; }
 .posts { list-style: none; padding: 0; }
 .posts time { margin-right: 0.75rem; }
 pre, code { font-family: ui-monospace, monospace; font-size: 0.9em; }
-pre { background: #f2f4f5; padding: 1rem; overflow-x: auto; }
-blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid #0f766e; color: #626a73; }
+pre { background: #1b1e21; padding: 1rem; overflow-x: auto; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid #5fd4c4; color: #959ea8; }
 img { max-width: 100%; }
