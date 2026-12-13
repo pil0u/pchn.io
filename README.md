@@ -15,6 +15,6 @@ lang: en
 Your text in Markdown.
 ```
 
-It is published at `https://pchn.io/blog/slug/` once pushed to `main`.
-
 Set `lang` on every post: `fr` or `en`. A page without it is declared French.
+
+It is published at `https://pchn.io/blog/slug/` once pushed to `main`.

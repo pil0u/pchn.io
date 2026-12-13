@@ -2,8 +2,8 @@ html { color-scheme: dark; }
 body { max-width: 65ch; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; background: #121416; color: #e4e7ea; }
 a { color: #5fd4c4; }
 a:visited { color: #b9a3e3; }
-header { margin: 1rem 0 2.5rem; }
-header a, header a:visited { color: inherit; font-weight: bold; text-decoration: none; }
+header { display: flex; justify-content: space-between; margin: 1rem 0 2.5rem; }
+.home, .home:visited { color: inherit; font-weight: bold; text-decoration: none; }
 time { color: #959ea8; font-variant-numeric: tabular-nums; }
 .posts { list-style: none; padding: 0; }
 .posts time { margin-right: 0.75rem; }
