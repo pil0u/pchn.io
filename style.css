@@ -1,0 +1,11 @@
+body { max-width: 40rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; color: #1f2328; }
+a { color: #0f766e; }
+header { margin: 1rem 0 2.5rem; }
+header a { color: inherit; font-weight: bold; text-decoration: none; }
+time { color: #626a73; font-variant-numeric: tabular-nums; }
+.posts { list-style: none; padding: 0; }
+.posts time { margin-right: 0.75rem; }
+pre, code { font-family: ui-monospace, monospace; font-size: 0.9em; }
+pre { background: #f2f4f5; padding: 1rem; overflow-x: auto; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid #0f766e; color: #626a73; }
+img { max-width: 100%; }

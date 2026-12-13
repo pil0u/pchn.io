@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<p>Hi, I'm Pierre-Loïc. I write about the small technical decisions behind my side projects. You can reach me at contact at this domain.</p>
+
+<ul class="posts">
+{%- for post in site.posts %}
+  <li><time>{{ post.date | date: "%Y-%m-%d" }}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+{%- endfor %}
+</ul>

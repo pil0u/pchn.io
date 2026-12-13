@@ -1,13 +1,6 @@
 ---
 layout: default
 ---
-{%- assign words = content | strip_html | number_of_words -%}
-<article>
-  <h1>{{ page.title }}</h1>
-  <p class="meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
-    · {{ words | divided_by: 200 | at_least: 1 }} min read
-  </p>
-  {{ content }}
-</article>
-<p class="back"><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+<h1>{{ page.title }}</h1>
+<p><time>{{ page.date | date: "%Y-%m-%d" }}</time></p>
+{{ content }}

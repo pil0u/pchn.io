@@ -15,5 +15,4 @@ lang: en   # optional: en (default) or fr
 Your text in Markdown.
 ```
 
-It is published at `https://pchn.io/blog/slug/` once pushed to `main`.
-Drafts go in `_drafts/` and are never published.
+It is published at `https://pchn.io/slug/` once pushed to `main`.
