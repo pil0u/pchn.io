@@ -16,4 +16,4 @@ img { max-width: 100%; }
 table { border-collapse: collapse; display: block; overflow-x: auto; }
 th, td { padding: 0.3rem 0.75rem; border-bottom: 1px solid #2b2f33; }
 mark { background: #134e4a; color: inherit; }
-.email { height: 1.75em; vertical-align: -0.58em; }
+.email { height: 1.75em; vertical-align: -0.58em; fill: none; stroke: currentColor; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; }
