@@ -1,2 +1,11 @@
-theme: jekyll-theme-hacker
-title: PCHN.IO
+title: pchn.io
+description: Chez pil0u
+lang: fr
+url: https://pchn.io
+permalink: /blog/:title/
+
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }
+
+exclude: [README.md, LICENSE]
