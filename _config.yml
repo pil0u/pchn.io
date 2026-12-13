@@ -1,7 +1,6 @@
 title: pchn.io
-description: Notes on the small technical decisions behind my side projects.
+description: ""
 url: https://pchn.io
-lang: en
 permalink: /blog/:title/
 
 defaults:

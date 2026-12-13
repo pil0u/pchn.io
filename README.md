@@ -8,11 +8,12 @@ Create `_posts/YYYY-MM-DD-slug.md`:
 
 ```markdown
 ---
-title: Moving a domain without losing a single email
-lang: en   # optional: en (default) or fr
+title: Post title
 ---
 
 Your text in Markdown.
 ```
 
 It is published at `https://pchn.io/blog/slug/` once pushed to `main`.
+
+Optionally, add `lang: fr` (or `en`) to the front matter to declare the post's language.
