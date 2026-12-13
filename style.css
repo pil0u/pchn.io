@@ -8,8 +8,11 @@ time { color: #959ea8; font-variant-numeric: tabular-nums; }
 .posts { list-style: none; padding: 0; }
 .posts time { margin-right: 0.75rem; }
 pre, code { font-family: ui-monospace, monospace; font-size: 0.9em; }
+code { background: #262a2f; padding: 0.1em 0.35em; border-radius: 3px; }
 pre { background: #1b1e21; padding: 1rem; overflow-x: auto; }
+pre code { background: none; padding: 0; font-size: inherit; }
 blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid #5fd4c4; color: #959ea8; }
 img { max-width: 100%; }
 table { border-collapse: collapse; display: block; overflow-x: auto; }
 th, td { padding: 0.3rem 0.75rem; border-bottom: 1px solid #2b2f33; }
+mark { background: #134e4a; color: inherit; }

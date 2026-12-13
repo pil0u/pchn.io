@@ -5,6 +5,12 @@ date: 2026-12-11
 
 Every Markdown feature this blog supports, to check how each one looks. This file lives in `_drafts/`, so it is never published.
 
+## Contents
+{:.no_toc}
+
+* Generated from the headings below
+{:toc}
+
 ## Text
 
 A plain paragraph. Line breaks inside a paragraph are ignored,
@@ -16,6 +22,8 @@ like this.
 *Italic*, **bold**, ***bold italic***, ~~strikethrough~~, and `inline code`.
 
 Escaped characters: \*not italic\*, \`not code\`, 1\. not a list.
+
+A code span that contains backticks: `` `dig` `` and HTML entities: &copy; &rarr; &nbsp;(non-breaking space).
 
 Typographic quotes and dashes are automatic: "quotes", 'single', -- en dash, --- em dash, and an ellipsis...
 
@@ -29,11 +37,21 @@ Typographic quotes and dashes are automatic: "quotes", 'single', -- en dash, ---
 
 ###### Level 6
 
+### A heading with a custom ID {#custom-id}
+
+Headings get an ID automatically (from their text) or a chosen one, so you can [link to this heading](#custom-id).
+
 ## Links
 
 An [inline link](https://pchn.io), a [link with a title](https://pchn.io "pchn.io homepage"), a [reference link][ref], and an autolink: <https://github.com/pil0u>.
 
 A link to a section of this page: [jump to Tables](#tables).
+
+An image that is also a link: [![pchn.io](/favicon.png)](https://pchn.io)
+
+A reference-style image: ![Favicon][logo]
+
+[logo]: /favicon.png
 
 [ref]: https://jekyllrb.com
 
@@ -61,6 +79,12 @@ Ordered:
    1. Sub-step
    2. Another sub-step
 3. Step three
+
+An ordered list starts at 1 whatever its first number, unless you add `{: start="7"}` right below it:
+
+7. Seventh
+8. Eighth
+{: start="7"}
 
 Task list:
 
@@ -139,6 +163,12 @@ Text above the rule.
 ---
 
 Text below the rule.
+
+## Hidden comments
+
+Visible text.<!-- A comment: hidden from readers, but anyone can read it in the page source. -->
+
+Only "Visible text." appears above.
 
 ## Footnotes
 
