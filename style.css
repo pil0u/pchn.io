@@ -1,7 +1,8 @@
 body { max-width: 40rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; color: #1f2328; }
 a { color: #0f766e; }
+a:visited { color: #6e5494; }
 header { margin: 1rem 0 2.5rem; }
-header a { color: inherit; font-weight: bold; text-decoration: none; }
+header a, header a:visited { color: inherit; font-weight: bold; text-decoration: none; }
 time { color: #626a73; font-variant-numeric: tabular-nums; }
 .posts { list-style: none; padding: 0; }
 .posts time { margin-right: 0.75rem; }

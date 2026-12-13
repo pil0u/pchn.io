@@ -2,7 +2,7 @@ title: pchn.io
 description: Notes on the small technical decisions behind my side projects.
 url: https://pchn.io
 lang: en
-permalink: /:title/
+permalink: /blog/:title/
 
 defaults:
   - scope: { type: posts }
