@@ -1,5 +1,5 @@
 html { color-scheme: dark; }
-body { max-width: 40rem; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; background: #121416; color: #e4e7ea; }
+body { max-width: 75ch; margin: 0 auto; padding: 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; background: #121416; color: #e4e7ea; }
 a { color: #5fd4c4; }
 a:visited { color: #b9a3e3; }
 header { margin: 1rem 0 2.5rem; }

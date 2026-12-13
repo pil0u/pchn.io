@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html{% if page.lang %} lang="{{ page.lang }}"{% endif %}>
+<html lang="{{ page.lang | default: site.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">

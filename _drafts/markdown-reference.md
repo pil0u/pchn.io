@@ -1,5 +1,6 @@
 ---
 title: Markdown reference
+lang: en
 date: 2026-12-11
 ---
 
